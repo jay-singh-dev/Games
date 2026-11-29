@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>✊ Rock Paper Scissors ✋</h1>
+
+      <h2 id="mode-heading">Choose Your Game Mode</h2>
+
+      <div class="mode-buttons">
+        <button onclick="setMode('computer')">🤖 Play with Computer</button>
+
+        <button onclick="setMode('friend')">👥 Play with Friend</button>
+      </div>
+
+      <div id="game-area" class="hidden">
+        <h2 id="mode-title">Game Mode</h2>
+
+        <div class="score-board">
+          <div class="score-box">
+            <h3 id="player1-name">You</h3>
+            <span id="score1">0</span>
+          </div>
+
+          <div class="score-box">
+            <h3 id="player2-name">Computer</h3>
+            <span id="score2">0</span>
+          </div>
+        </div>
+
+        <h2 id="status">Choose your move!</h2>
+
+        <div id="choices" class="choices">
+          <button onclick="selectMove('rock')">✊</button>
+          <button onclick="selectMove('paper')">✋</button>
+          <button onclick="selectMove('scissors')">✌️</button>
+        </div>
+
+        <div id="pass-screen" class="hidden">
+          <h2>🔒 Choice Locked!</h2>
+
+          <p id="pass-message">Pass the device to Player 2.</p>
+
+          <button class="next-btn" onclick="nextPlayer()">
+            Ready - Continue
+          </button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+          <div class="moves">
+            <p id="move1">Player 1: -</p>
+            <p id="move2">Player 2: -</p>
+          </div>
+
+          <h2 id="result">Result</h2>
+
+          <button class="next-btn" onclick="nextRound()">Next Round</button>
+        </div>
+
+        <button class="reset" onclick="resetGame()">Reset Game</button>
+
+        <button class="home-btn" onclick="goHome()">🏠 Home</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
